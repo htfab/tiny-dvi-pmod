@@ -3265,8 +3265,9 @@
 			)
 			(symbol "MS9288A_0_0"
 				(pin no_connect line
-					(at -27.94 -15.24 0)
+					(at -3.81 -13.97 0)
 					(length 2.54)
+					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -3769,7 +3770,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -31.75 90)
+					(at -2.54 -31.75 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -3902,6 +3903,24 @@
 						)
 					)
 					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -31.75 90)
+					(length 2.54)
+					(name "PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5393,7 +5412,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 176.53) (xy 116.84 179.07)
+			(xy 114.3 176.53) (xy 114.3 179.07)
 		)
 		(stroke
 			(width 0)
@@ -5980,6 +5999,16 @@
 			(type default)
 		)
 		(uuid "5aad8691-4fc4-41be-9d53-6f3f7cf9c670")
+	)
+	(wire
+		(pts
+			(xy 119.38 176.53) (xy 119.38 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c5f0c33-c1d2-4605-ac3e-a6f6821cbd7a")
 	)
 	(wire
 		(pts
@@ -12225,6 +12254,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 119.38 179.07 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b242f36-6f01-4117-989f-6f4364871781")
+		(property "Reference" "#PWR062"
+			(at 119.38 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 182.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 119.38 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76f13ff3-dcc7-44c6-9af2-cfa6b42c93a0")
+		)
+		(instances
+			(project "tiny-dvi-pmod"
+				(path "/48d88fc2-ef96-4320-9e25-3db84dc2dfb5"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 40.64 30.48 0)
 		(unit 1)
@@ -13083,7 +13190,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 116.84 179.07 0)
+		(at 114.3 179.07 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13094,7 +13201,7 @@
 		(dnp no)
 		(uuid "3738a9b8-1380-4872-9535-fbe2a7e71c5c")
 		(property "Reference" "#PWR031"
-			(at 116.84 185.42 0)
+			(at 114.3 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13105,7 +13212,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 116.84 182.626 0)
+			(at 114.3 182.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13115,7 +13222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 179.07 0)
+			(at 114.3 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13126,7 +13233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 179.07 0)
+			(at 114.3 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13137,7 +13244,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 179.07 0)
+			(at 114.3 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21197,6 +21304,9 @@
 		)
 		(pin "3"
 			(uuid "53f38ebf-ef24-4216-82d6-87c43414e995")
+		)
+		(pin "49"
+			(uuid "c4ac6730-30cf-4d7a-a361-66515b19ef34")
 		)
 		(instances
 			(project "tiny-dvi-pmod"
