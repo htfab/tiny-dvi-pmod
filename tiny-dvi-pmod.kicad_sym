@@ -1690,7 +1690,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -17.78 0)
+				(at -27.94 -15.24 0)
 				(length 2.54)
 				(name "MCUSEL"
 					(effects
@@ -1942,7 +1942,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -22.86 0)
+				(at -27.94 -20.32 0)
 				(length 2.54)
 				(name "XTALI"
 					(effects
@@ -1960,7 +1960,7 @@
 				)
 			)
 			(pin output line
-				(at -27.94 -25.4 0)
+				(at -27.94 -22.86 0)
 				(length 2.54)
 				(name "XTALO"
 					(effects
@@ -1978,7 +1978,7 @@
 				)
 			)
 			(pin output line
-				(at -27.94 -10.16 0)
+				(at -27.94 -7.62 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -1996,7 +1996,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -12.7 0)
+				(at -27.94 -10.16 0)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -2014,7 +2014,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 6.35 0)
+				(at -27.94 5.08 0)
 				(length 2.54)
 				(name "ALIN"
 					(effects
@@ -2032,7 +2032,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 3.81 0)
+				(at -27.94 2.54 0)
 				(length 2.54)
 				(name "ARIN"
 					(effects
@@ -2050,7 +2050,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 22.86 0)
+				(at -27.94 21.59 0)
 				(length 2.54)
 				(name "HSIN"
 					(effects
@@ -2068,7 +2068,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 20.32 0)
+				(at -27.94 19.05 0)
 				(length 2.54)
 				(name "VSIN"
 					(effects
@@ -2086,7 +2086,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 13.97 0)
+				(at -27.94 12.7 0)
 				(length 2.54)
 				(name "GIN"
 					(effects
@@ -2104,7 +2104,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 16.51 0)
+				(at -27.94 15.24 0)
 				(length 2.54)
 				(name "RIN"
 					(effects
@@ -2211,7 +2211,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -5.08 0)
+				(at -27.94 -2.54 0)
 				(length 2.54)
 				(name "VREF"
 					(effects
@@ -2229,7 +2229,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 11.43 0)
+				(at -27.94 10.16 0)
 				(length 2.54)
 				(name "BIN"
 					(effects
