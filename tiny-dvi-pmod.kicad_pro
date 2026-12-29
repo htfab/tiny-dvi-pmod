@@ -724,7 +724,7 @@
         "uuid": "48d88fc2-ef96-4320-9e25-3db84dc2dfb5"
       }
     ],
-    "used_designators": "#FLG3-7,#PWR13-15,#PWR18-62,C2-32,FB1-3,J2-4,R25-38,R40-42,U2-4,Y1",
+    "used_designators": "#FLG3-7,#PWR13-15,#PWR18-62,C2-32,FB1-3,J2-4,R25-38,R40-42,U2-4,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -734,8 +734,8 @@
     ]
   ],
   "text_variables": {
-    "NAME": "TinyVGA",
-    "VERSION": "v1.2"
+    "NAME": "TinyDVI",
+    "VERSION": "v0.9"
   },
   "tuning_profiles": {
     "meta": {
