@@ -1656,7 +1656,7 @@
 		(at 168.307336 92.185603 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C21"
+		(property "Reference" "C23"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2248,6 +2248,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19169e30-091d-4ba0-a3d5-08c90b24d302")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db19230f-d6c7-4d37-8ee5-7e1375c4168b")
 			(effects
 				(font
 					(size 1 1)
@@ -5066,7 +5079,7 @@
 				(pins "1" "3" "5" "2" "4" "6")
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -5513,6 +5526,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1b9cda95-f05b-4a8c-972e-43fb22e7e1c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30bc631d-1d16-4f8c-8e59-46edb4d480d9")
 			(effects
 				(font
 					(size 1 1)
@@ -7230,7 +7256,7 @@
 		(at 174.4 92.19 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8874,7 +8900,7 @@
 		(at 147.25 89.275 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C24"
+		(property "Reference" "C21"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9060,7 +9086,7 @@
 		(at 172.1 92.226385)
 		(descr "Texas DSG0008A WSON, 8 Pin (https://www.ti.com/lit/ds/symlink/mspm0c1104.pdf)")
 		(tags "Texas WSON NoLead")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 0 -1.95 0)
 			(layer "F.SilkS")
 			(uuid "3870cce8-32b8-4b12-a581-d66a9f8bebc9")
@@ -9346,7 +9372,7 @@
 			(size 0.6 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-C1-)")
+			(net "Net-(U4-C1-)")
 			(pinfunction "C1-_2")
 			(pintype "passive")
 			(uuid "89f3a423-bdd1-4d12-902b-02d045e4116b")
@@ -9356,7 +9382,7 @@
 			(size 0.6 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-C1+)")
+			(net "Net-(U4-C1+)")
 			(pinfunction "C1+_3")
 			(pintype "passive")
 			(uuid "df91bf4d-106b-4207-b86d-f4a316b02f76")
@@ -10306,10 +10332,10 @@
 		(at 142.2375 91.85)
 		(descr "TSOT, 5 Pin (https://www.jedec.org/sites/default/files/docs/MO-193D.pdf variant AB)")
 		(tags "TSOT TO_SOT_SMD")
-		(property "Reference" "U4"
-			(at 1.8375 0 0)
+		(property "Reference" "U3"
+			(at 2.6625 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "ef34380c-d3e0-403b-a503-dea4573dfa0b")
+			(uuid "6571381b-fa24-4156-9c62-883916387858")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -10321,7 +10347,7 @@
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8fdcf7cb-820c-4cc3-959a-785c375affbf")
+			(uuid "3b124224-5b74-41c3-a725-39845aeb53e8")
 			(effects
 				(font
 					(size 1 1)
@@ -10333,7 +10359,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d38884cc-bcfd-4d6c-8303-cde57c083314")
+			(uuid "d817ad56-4210-4f52-955b-b788af35464a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10344,7 +10370,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d74f67c5-2b8b-47ec-a6d6-778d2a440a8b")
+			(uuid "e01f5456-5cb0-4325-a1ec-1776547bca3f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10395,6 +10421,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1d8b986f-3a21-4e9c-8675-1c75db78a481")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bda175a-e04b-42c3-a37a-7429b34b01ed")
 			(effects
 				(font
 					(size 1 1)
@@ -10713,7 +10752,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-SNS{slash}NC-Pad4)")
+			(net "unconnected-(U3-SNS{slash}NC-Pad4)")
 			(pinfunction "SNS/NC_4")
 			(pintype "unspecified+no_connect")
 			(uuid "dd48882b-d163-4703-8854-21d68c4935c5")
@@ -11108,7 +11147,7 @@
 		(at 140.9 89 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C23"
+		(property "Reference" "C20"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12639,7 +12678,7 @@
 		(at 169.810896 92.185325 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12793,7 +12832,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-C1+)")
+			(net "Net-(U4-C1+)")
 			(pintype "passive")
 			(uuid "7918cc4a-8afa-470c-80fb-5d069eb001f4")
 		)
@@ -12802,7 +12841,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-C1-)")
+			(net "Net-(U4-C1-)")
 			(pintype "passive")
 			(uuid "d054b2a5-9dcb-4299-97f9-c4b601f3e282")
 		)
@@ -21233,38 +21272,6 @@
 		(uuid "98d7f601-cbd8-4616-8531-2271dc3a3263")
 	)
 	(segment
-		(start 171.15 91.976385)
-		(end 170.376956 91.976385)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U3-C1-)")
-		(uuid "0f1652b9-0be8-4ddf-a323-361cee408e84")
-	)
-	(segment
-		(start 170.376956 91.976385)
-		(end 169.810896 91.410325)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U3-C1-)")
-		(uuid "c2eaee1c-37a1-4379-bbb1-43e2d1b46d1e")
-	)
-	(segment
-		(start 171.15 92.476385)
-		(end 170.294836 92.476385)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U3-C1+)")
-		(uuid "0728b495-a528-4605-a69d-880cb51caf7c")
-	)
-	(segment
-		(start 170.294836 92.476385)
-		(end 169.810896 92.960325)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U3-C1+)")
-		(uuid "fbaeb34f-7c80-4a52-b4af-b7eab36b3cc1")
-	)
-	(segment
 		(start 158.223532 86.678148)
 		(end 156.67168 88.23)
 		(width 0.2)
@@ -23439,6 +23446,38 @@
 		(layer "F.Cu")
 		(net "/SWREF")
 		(uuid "f21a0e14-f85c-4d1c-bef2-04ce0bc78d04")
+	)
+	(segment
+		(start 171.15 92.476385)
+		(end 170.294836 92.476385)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4-C1+)")
+		(uuid "0728b495-a528-4605-a69d-880cb51caf7c")
+	)
+	(segment
+		(start 170.294836 92.476385)
+		(end 169.810896 92.960325)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4-C1+)")
+		(uuid "fbaeb34f-7c80-4a52-b4af-b7eab36b3cc1")
+	)
+	(segment
+		(start 171.15 91.976385)
+		(end 170.376956 91.976385)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4-C1-)")
+		(uuid "0f1652b9-0be8-4ddf-a323-361cee408e84")
+	)
+	(segment
+		(start 170.376956 91.976385)
+		(end 169.810896 91.410325)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4-C1-)")
+		(uuid "c2eaee1c-37a1-4379-bbb1-43e2d1b46d1e")
 	)
 	(zone
 		(net "GND")

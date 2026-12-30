@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "tiny-dvi-pmod") (type "KiCad") (uri "${KIPRJMOD}/tiny-dvi-pmod.pretty") (options "") (descr ""))
+)
